@@ -58,4 +58,8 @@ cmd: {
 
 And everything that script prints out, you will also get with `onCmdOutput` event.
 
-P.S. Make sure to give your script execution rights: `chmod +x post-deploy.sh`
+P.S. Make sure to give your script execution rights:
+
+```shell
+chmod +x post-deploy.sh
+```
