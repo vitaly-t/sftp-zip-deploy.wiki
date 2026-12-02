@@ -35,7 +35,7 @@ Feature/Archiver | ZIP    | 7-ZIP |
 | Large files | Terrible, falls over on files over 2GB (reads complete files into memory) | Perfect (balanced streaming) |
 | Progress Tracking | Bad, provides invalid percent numbers (based on files count) | Perfect, based on actual volume |
 
-To summarize, 7-ZIP is vastly superior to ZIP compression in this library, and is highly recommended.
+To summarize, 7-ZIP is vastly superior to ZIP compression in this library, and is highly recommended over ZIP.
 
 The only reason ZIP is still the default in this library is because your server may need to 7-ZIP package installed, while
 ZIP-s are universally supported.
