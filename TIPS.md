@@ -9,5 +9,17 @@ Both `ZipArchiveOptions` and `I7zipOptions` types support the same `onProgress(p
 * For 7-ZIP, the progress is precise, as reported by `7z` archiver binary. It is reported gradually, with percent figure based on the actual compressed amount (correct volumetric measurement).
 * For ZIP, the progress is calculated based on the number of files, which is reported frequently, and with inaccurate percent figure, as file count has little relation to the amount of data.
 
+```ts
+{
+    // inside ISftpZipDeployConfig
+
+    zipOptions: {
+        onProgress(percent) {
+            console.log(percent);
+        }
+    }
+}
+```
+
 [zipOptions]:https://github.com/vitaly-t/sftp-zip-deploy/blob/main/src/types.ts#L47
 [sftp-zip-deploy]:https://github.com/vitaly-t/sftp-zip-deploy
