@@ -15,7 +15,7 @@ Both `ZipArchiveOptions` and `I7zipOptions` types support the same `onProgress(p
 
     zipOptions: {
         onProgress(percent) {
-            console.log(percent);
+            console.log(`compressed: ${percent}%`);
         }
     }
 }
