@@ -28,9 +28,9 @@ Both `ZipArchiveOptions` and `I7zipOptions` types support the same `onProgress(p
 
 A list of differences between ZIP and 7-ZIP in this library, to help you better decide which one you should use.
 
-Feature| ZIP    | 7-ZIP |
+Feature/Archive | ZIP    | 7-ZIP |
 | -------- | -------- | ------- |
 | Driver Type | JavaScript / Native  | Binary / Pre-built for each platform |
 | Compression | Good for binary files, bad for text files | Good for binary files, great for text files |
-
+| Large files | Terrible, falls over on files on 2GB (reads complete files into memory) | Perfect |
 
