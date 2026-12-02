@@ -55,3 +55,5 @@ cmd: {
     after: 'cd /root/my-scripts && ./post-deploy.sh'
 }
 ```
+
+And everything that script prints out, you will also get with `onCmdOutput` event.
