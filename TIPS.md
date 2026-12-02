@@ -46,7 +46,7 @@ ZIP-s are universally supported.
 
 This is for cases when after deploying and unpacking archive you need to do many other things on the server in order to start/restart the deployed product.
 
-This library supports only a single-line `after` and `before` commands.
+This library supports only a single-line `after` and `before` commands, and putting too much into them isn't great.
 
 For complex steps, simply create a script on the server that will do everything, from unpacking the archive to all other custom steps needed. And then use `cmd.after` to just execute that script.
 
