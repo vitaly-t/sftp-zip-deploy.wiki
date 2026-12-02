@@ -33,7 +33,7 @@ Feature/Archiver | ZIP    | 7-ZIP |
 | Driver Type | JavaScript / Native  | Binary / Pre-built for each platform |
 | Compression | Good for binary files, bad for text files | Good for binary files, great for text files |
 | Large files | Terrible, falls over on files over 2GB (reads complete files into memory) | Perfect (balanced streaming) |
-| Progress Tracking | Bad, provides invalid percent numbers (based on files count) | Perfect volumetric figures |
+| Progress Tracking | Bad, provides invalid percent numbers (based on files count) | Perfect, based on actual volume |
 
 To summarize, 7-ZIP is vastly superior to ZIP compression in this library, and is highly recommended.
 
