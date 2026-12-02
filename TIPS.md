@@ -1,5 +1,11 @@
 Collection of useful tips and examples for [sftp-zip-deploy].
 
+* [onProgress]:#onProgress
+* [ZIP vs 7-ZIP]:#ZIP vs 7-ZIP
+* [Large Commands]:#Large-Commands
+* [Summary]:#Summary
+
+
 ## onProgress event
 
 When deploying a very large folder (100MB+), archiving process may take noticeable time, for which you'd want to start using `onProgress` handler, which you can set via property [zipOptions].
