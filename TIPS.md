@@ -23,3 +23,8 @@ Both `ZipArchiveOptions` and `I7zipOptions` types support the same `onProgress(p
 
 [zipOptions]:https://github.com/vitaly-t/sftp-zip-deploy/blob/main/src/types.ts#L47
 [sftp-zip-deploy]:https://github.com/vitaly-t/sftp-zip-deploy
+
+## ZIP vs 7-ZIP
+
+Compiled below is a list of differences between ZIP and 7-ZIP in this library, to help you better decide which one you should use.
+
