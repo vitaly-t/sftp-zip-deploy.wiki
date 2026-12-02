@@ -9,5 +9,5 @@ Both `ZipArchiveOptions` and `I7zipOptions` support the same `onProgress(percent
 * For 7-ZIP, the progress is precisely as reported by `7z` archiver binary. It is reported gradually, with percent based on the actual compressed amount.
 * For ZIP, the progress is calculated based on the number of files, which is reported frequently, and with inaccurate percent figure.
 
-i.e. 7-ZIP progress is an accurate volumetric figure, and ZIP progress in inaccurate file-number figure.
+i.e. 7-ZIP progress is a gradual and accurate volumetric figure, while ZIP progress is a frequent inaccurate file-number figure.
 
