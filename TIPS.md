@@ -2,10 +2,11 @@ Collection of useful tips and examples for `sftp-zip-deploy`.
 
 ## onProgress event
 
-When deploying a very large folder (100MB+), archiving process may take noticeable time, for which you'd want to start using `onProgress` handler, which you can set via property `zipOptions`.
+When deploying a very large folder (100MB+), archiving process may take noticeable time, for which you'd want to start using `onProgress` handler, which you can set via property [zipOptions].
 
 Both `ZipArchiveOptions` and `I7zipOptions` types support the same `onProgress(percent: number)` callback, which however works differently for ZIP and 7-ZIP:
 
 * For 7-ZIP, the progress is precise, as reported by `7z` archiver binary. It is reported gradually, with percent figure based on the actual compressed amount (correct volumetric measurement).
 * For ZIP, the progress is calculated based on the number of files, which is reported frequently, and with inaccurate percent figure, as file count has little relation to the amount of data.
 
+[zipOptions]:https://github.com/vitaly-t/sftp-zip-deploy/blob/main/src/types.ts#L47
