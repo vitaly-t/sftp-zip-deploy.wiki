@@ -1,4 +1,4 @@
-Collection of useful tips for `sftp-zip-deploy`.
+Collection of useful tips and examples for `sftp-zip-deploy`.
 
 ## onProgress event
 
