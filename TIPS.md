@@ -1,10 +1,9 @@
 Collection of useful tips and examples for [sftp-zip-deploy].
 
-* [onProgress]:(#onprogress)
-* [ZIP vs 7-ZIP]:(#zip-vs-7-zip)
-* [Large Commands]:(#large-commands)
-* [Summary]:(#summary)
-
+* [onProgress](#onprogress)
+* [ZIP vs 7-ZIP](#zip-vs-7-zip)
+* [Large Commands](#large-commands)
+* [Summary](#summary)
 
 ## onProgress event
 
