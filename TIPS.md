@@ -1,4 +1,4 @@
-Collection of useful tips and examples for `sftp-zip-deploy`.
+Collection of useful tips and examples for [sftp-zip-deploy].
 
 ## onProgress event
 
@@ -10,3 +10,4 @@ Both `ZipArchiveOptions` and `I7zipOptions` types support the same `onProgress(p
 * For ZIP, the progress is calculated based on the number of files, which is reported frequently, and with inaccurate percent figure, as file count has little relation to the amount of data.
 
 [zipOptions]:https://github.com/vitaly-t/sftp-zip-deploy/blob/main/src/types.ts#L47
+[sftp-zip-deploy]:https://github.com/vitaly-t/sftp-zip-deploy
