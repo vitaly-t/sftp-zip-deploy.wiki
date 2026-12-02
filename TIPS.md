@@ -41,3 +41,11 @@ The only reason ZIP is still the default in this library is because your SFTP se
 ZIP-s are universally supported.
 
 [zip-a-folder]:https://github.com/maugenst/zip-a-folder
+
+## Large Commands
+
+This is for cases when after deploying and unpacking archive you need to do many other things on the server in order to start/restart the deployed product.
+
+This library supports only a single-line `after` and `before` commands. For complex steps, simply create a custom script on the server
+that will do everything, from unpacking the archive to all other custom steps needed. And use `cmd.after` just to execute that script.
+
