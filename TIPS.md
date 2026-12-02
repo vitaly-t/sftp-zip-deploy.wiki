@@ -31,7 +31,6 @@ A list of differences between ZIP and 7-ZIP in this library, to help you better 
 Feature| ZIP    | 7-ZIP |
 | -------- | -------- | ------- |
 | Driver Type | JavaScript / Native  | Binary / Pre-built for each platform |
-| Binary Compression | Good | Good |
-| Text Compression | Terrible | Excellent |
-| Speed | Good    | Good    |
+| Compression | Good for binary files, bad for text files | Good for binary files, great for text files |
+
 
