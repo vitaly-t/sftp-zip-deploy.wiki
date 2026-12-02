@@ -37,7 +37,7 @@ Feature/Archiver | ZIP    | 7-ZIP |
 
 To summarize, 7-ZIP is vastly superior to ZIP archiving in this library, and is highly recommended over ZIP.
 
-The only reason ZIP is still the default in this library is because your server may need a 7-ZIP package installed, while
+The only reason ZIP is still the default in this library is because your SFTP server may need a 7-ZIP package installed, while
 ZIP-s are universally supported.
 
 [zip-a-folder]:https://github.com/maugenst/zip-a-folder
