@@ -7,5 +7,7 @@ When deploying a very large folder (100MB+), archiving process may take noticeab
 Both `ZipArchiveOptions` and `I7zipOptions` support the same `onProgress(percent: number)` callback, which however works differently for ZIP and 7-Zip:
 
 * For 7-ZIP, the progress is precisely as reported by `7z` archiver binary. It is reported gradually, with percent based on the actual compressed amount.
-* For ZIP, the progress is calculated based on the number of files, which is reported too quickly, with inaccurate percent figure.
+* For ZIP, the progress is calculated based on the number of files, which is reported frequently, and with inaccurate percent figure.
+
+i.e. 7-ZIP progress is an accurate volumetric figure, and ZIP progress in inaccurate file-number figure.
 
