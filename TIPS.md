@@ -48,7 +48,7 @@ This is for cases when after deploying and unpacking archive you need to do many
 
 This library supports only a single-line `after` and `before` commands.
 
-For complex steps, simply create a script on the server that will do everything, from unpacking the archive to all other custom steps needed. And use `cmd.after` just to execute that script.
+For complex steps, simply create a script on the server that will do everything, from unpacking the archive to all other custom steps needed. And then use `cmd.after` to just execute that script.
 
 ```ts
 cmd: {
