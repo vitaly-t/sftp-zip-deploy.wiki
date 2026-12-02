@@ -32,5 +32,6 @@ Feature/Archive | ZIP    | 7-ZIP |
 | -------- | -------- | ------- |
 | Driver Type | JavaScript / Native  | Binary / Pre-built for each platform |
 | Compression | Good for binary files, bad for text files | Good for binary files, great for text files |
-| Large files | Terrible, falls over on files on 2GB (reads complete files into memory) | Perfect |
+| Large files | Terrible, falls over on files over 2GB (reads complete files into memory) | Perfect |
+| Progress Tracking | Bad, provides invalid percent numbers (based on files count) | Perfect volumetric figures |
 
