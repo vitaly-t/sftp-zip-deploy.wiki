@@ -63,3 +63,15 @@ P.S. Make sure to give your script execution rights:
 ```shell
 chmod +x post-deploy.sh
 ```
+
+## Summary
+
+API's main function `zipAndDeploy` resolves with [IZipDeploySummary], which contains a nice summary of everything that was done, including overal `duration` figure the entire operation consumed.
+
+```ts
+const summary = await zipAndDeploy({/* all properties */});
+
+console.log(`Finished in ${summary.duration} seconds`);
+```
+
+[IZipDeploySummary]:https://github.com/vitaly-t/sftp-zip-deploy/blob/main/src/types.ts#L152
