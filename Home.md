@@ -36,6 +36,6 @@ Worth noting, this only matters for large deployments, when the distribution fol
 
 I have tested `archiver` library, and found to be unsatisfying also:
 
-* It's archiving progress is useless, reporting just files some times, which is not a real progress.
-* Despite huge adaptation, it appears to have lost all supporters. What is goin on? 🙄 
+* It's archiving progress is useless, reporting just files sometimes, which is not a real progress.
+* Despite huge adaptation, it appears to have lost all supporters. What is going on? 🙄 
 
