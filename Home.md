@@ -6,6 +6,8 @@ Improvement ideas for later implementation.
 
 I should dump `zip-a-folder` in favour of `archiver`, which does proper streaming + progress tracking.
 
+It will at least add proper streaming + progress tracking, which is a big improvement.
+
 ```ts
 import fs from 'node:fs';
 import archiver from 'archiver';
