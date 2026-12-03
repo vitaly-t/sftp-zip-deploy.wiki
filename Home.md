@@ -39,3 +39,5 @@ I have tested `archiver` library, and found to be unsatisfying also:
 * It's archiving progress is useless, reporting just files sometimes, which is not a real progress.
 * Despite huge adaptation, it appears to have lost all supporters. What is going on? 🙄 
 
+At least, `zip-a-folder` is actively maintained and issues are being addressed, which is reassuring.
+
