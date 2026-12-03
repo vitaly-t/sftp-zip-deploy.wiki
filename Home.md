@@ -1,5 +1,7 @@
 ## TODO
 
+Improvement ideas for later implementation.
+
 ### Replace ZIP driver.
 
 I should dump `zip-a-folder` in favour of `archiver`, which does proper streaming + progress tracking.
