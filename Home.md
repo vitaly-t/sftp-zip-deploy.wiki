@@ -1,1 +1,25 @@
-Welcome to the sftp-zip-deploy wiki!
+## TODO
+
+I probably shuld dump `zip-a-folder` in favour of `archiver`, which does proper streaming + progress tracking.
+
+```ts
+import fs from 'node:fs';
+import archiver from 'archiver';
+
+const output = fs.createWriteStream('output.zip');
+const archive = archiver('zip', { zlib: { level: 9 } });
+
+archive.on('progress', (progress) => {
+  const { processed, total } = progress.entries;
+  const { processedBytes, totalBytes } = progress.fs;
+  console.log(`Files: ${processed}/${total} | Bytes: ${processedBytes}/${totalBytes}`);
+});
+
+archive.on('error', (err) => {
+  throw err;
+});
+
+archive.pipe(output);
+archive.directory('source-folder/', false);
+archive.finalize();
+```
