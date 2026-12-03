@@ -31,3 +31,11 @@ archive.finalize();
 ```
 
 Worth noting, this only matters for large deployments, when the distribution folder is way more than 100MB, which for 99% of users won't even matter.
+
+**UPDATE**
+
+I have tested `archiver` library, and found to be unsatisfying also:
+
+* It's archiving progress is useless, reporting just files some times, which is not a real progress.
+* Despite huge adaptation, it appears to have lost all supporters. What is goin on? 🙄 
+
