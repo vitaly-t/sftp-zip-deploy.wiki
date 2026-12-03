@@ -1,6 +1,8 @@
 ## TODO
 
-* I should dump `zip-a-folder` in favour of `archiver`, which does proper streaming + progress tracking.
+### Replace ZIP driver.
+
+I should dump `zip-a-folder` in favour of `archiver`, which does proper streaming + progress tracking.
 
 ```ts
 import fs from 'node:fs';
