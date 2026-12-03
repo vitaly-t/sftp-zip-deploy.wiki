@@ -29,3 +29,5 @@ archive.pipe(output);
 archive.directory('source-folder/', false);
 archive.finalize();
 ```
+
+Worth noting, this only matters for large deployments, when the distribution folder is way more than 100MB, which for 99% of users won't even matter.
