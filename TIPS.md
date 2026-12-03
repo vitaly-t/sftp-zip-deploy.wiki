@@ -37,7 +37,7 @@ Feature/Archiver | ZIP    | 7-ZIP |
 | -------- | -------- | ------- |
 | Driver Type | JavaScript native: [zip-a-folder] | [Official binaries distribution](https://www.7-zip.org/download.html), pre-built for each platform |
 | Compression | Good for binary files, bad for text files | Good for binary files, great for text files |
-| Large files | Terrible, falls over on files over 2GB (reads complete files into memory) | Perfect (balanced streaming) |
+| Large files | Terrible, falls over on files over 2GB (reads complete files into memory) - [see open issue](https://github.com/maugenst/zip-a-folder/issues/84) | Perfect (balanced streaming) |
 | Progress Tracking | Bad, provides invalid percent numbers (based on files count) | Perfect, based on actual volume |
 
 To summarize, 7-ZIP is vastly superior to ZIP archiving in this library, and is highly recommended over ZIP.
