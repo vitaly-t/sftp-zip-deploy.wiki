@@ -47,6 +47,8 @@ ZIP-s are universally supported.
 
 [zip-a-folder]:https://github.com/maugenst/zip-a-folder
 
+P.S. I am planning to replace the current ZIP driver, [see here](https://github.com/vitaly-t/sftp-zip-deploy/wiki#replace-zip-driver).
+
 ## Large Commands
 
 This is for cases when after deploying and unpacking archive you need to do many other things on the server in order to start/restart the deployed product.
